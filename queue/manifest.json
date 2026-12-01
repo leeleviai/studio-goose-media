@@ -352,5 +352,23 @@
       "04",
       "06"
     ]
+  },
+  {
+    "date": "2026-12-01",
+    "time": "09:22",
+    "unit": "open-day-reel",
+    "title": "ריל יום פתוח 22.12.26",
+    "type": "reel",
+    "folder": "posts/open-day-2027-reel",
+    "feed": [
+      "feed/reel.mp4",
+      "feed/cover.jpg"
+    ],
+    "stories": [],
+    "manual_stories": [],
+    "published": "2026-12-01 09:24",
+    "note": "מתפרסם במשימה נפרדת, בלי קידום (לפי בקשת לי).",
+    "permalink": "https://www.instagram.com/reel/DgZb16Kgpmc/",
+    "media_id": "18128066611924369"
   }
 ]
