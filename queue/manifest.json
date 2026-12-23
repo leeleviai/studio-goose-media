@@ -300,7 +300,11 @@
       "02",
       "04",
       "06"
-    ]
+    ],
+    "published": "2026-12-23 09:24",
+    "permalink": "",
+    "boost_adset": "error: Windsor has no facebook ad account configured (create_adset failed, nothing created)",
+    "media_id": "18151758664587987"
   },
   {
     "date": "2026-12-30",
